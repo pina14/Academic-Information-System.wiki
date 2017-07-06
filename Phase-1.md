@@ -6,15 +6,15 @@ When the iterator ends, the position in the tree where it ends represents a vali
 Once the command is settled, it’s executed and its result is later presented to output.
  
 ## Important Classes and Interfaces:
-App:** Main class, where is found the “program”.   
+App: Main class, where is found the “program”.   
 
-**[Router](https://github.com/isel-leic-ls/1617-2-LI41D-G2/blob/be7e686084fbd9a2df0564eec35c204153f74ffd/src/main/java/pt/isel/ls/Router.java):** Auxiliary class that has a method to find the commands.  
+Router: Auxiliary class that has a method to find the commands.  
 
-**[Tools](https://github.com/isel-leic-ls/1617-2-LI41D-G2/blob/be7e686084fbd9a2df0564eec35c204153f74ffd/src/main/java/pt/isel/ls/Tools.java):** Auxiliary class to provide auxiliary methods and fields.  
+Tools: Auxiliary class to provide auxiliary methods and fields.  
 
-**[Command](https://github.com/isel-leic-ls/1617-2-LI41D-G2/blob/be7e686084fbd9a2df0564eec35c204153f74ffd/src/main/java/pt/isel/ls/Commands/Command.java):** Interface containing the declaration of the method to perform an instruction.  
+Command: Interface containing the declaration of the method to perform an instruction.  
 
-**[Result](https://github.com/isel-leic-ls/1617-2-LI41D-G2/blob/be7e686084fbd9a2df0564eec35c204153f74ffd/src/main/java/pt/isel/ls/Result/Result.java):** Interface containing the declaration of the method to print to the output.
+Result: Interface containing the declaration of the method to print to the output.
 
 ## Important Data Structures:
 **Tree:** Used to validate instructions and returning its command.  
