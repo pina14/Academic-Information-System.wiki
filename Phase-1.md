@@ -1,4 +1,4 @@
-#  [Phase 1](https://github.com/isel-leic-ls/1617-2-common/wiki/phase1)
+#  [Phase 1 Requirements](https://github.com/isel-leic-ls/1617-2-common/wiki/phase1)
 ## How the program works?
 In the first phase, the program works by receiving an instruction passed in arguments, executing it and printing its result.
 To validate the instruction, it’s created a tree data structure that represents all of the existing commands and an Iterator to iterate over the arguments.
