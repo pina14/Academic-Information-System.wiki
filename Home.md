@@ -1,6 +1,6 @@
 * Hugo Fora A42121
 
-[Data Modulation](https://github.com/isel-leic-ls/1617-2-LI41D-G2/wiki/Modelação-dos-dados)
+[Data Modulation](https://github.com/isel-leic-ls/1617-2-LI41D-G2/wiki/Data-Modulation)
 
 [Phase 1](https://github.com/isel-leic-ls/1617-2-LI41D-G2/wiki/Phase-1)
 
