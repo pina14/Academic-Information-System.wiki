@@ -1,0 +1,6 @@
+#  [Phase 4 Requirements](https://github.com/isel-leic-ls/1617-2-common/wiki/phase4)
+In this phase the application was meant to be hosted on the [Heroku](https://www.heroku.com) and [AppHarbor](https://appharbor.com) PaaS providers, so the application had to suffer some changes namely it now has two ways of running, it can run on command line and localhost has before and as a novelty it can run from a remote server, meaning now any one can run the application by visiting its link in [Application](https://s1617-2-li41d-g02.herokuapp.com/). To do so it was needed to host the server that was being used in SQL server management in the AppHarbor so that the dataBase could still be in SQL Server.
+
+Another change was the fact that know the application as a logger, so that it is possible to know how the application is running even if it is doing so on a remote computer. To do so it was used the [Simple Logging Facade for Java (SLF4J)](https://www.slf4j.org/manual.html), and it was added to every error of the application a warn message and to those exception that are of the sql a error message.
+
+The final part of this phase was to add support for the commands with POST method so that a user can add new elements of certains tables.
