@@ -6,15 +6,15 @@ When the iterator ends, the position in the tree where it ends represents a vali
 Once the command is settled, it’s executed and its result is later presented to output.
  
 ## Important Classes and Interfaces:
-App: Main class, where is found the “program”.   
+**App:** Main class, where is found the “program”.   
 
-Router: Auxiliary class that has a method to find the commands.  
+**Router:** Auxiliary class that has a method to find the commands.  
 
-Tools: Auxiliary class to provide auxiliary methods and fields.  
+**Tools:** Auxiliary class to provide auxiliary methods and fields.  
 
-Command: Interface containing the declaration of the method to perform an instruction.  
+**Command:** Interface containing the declaration of the method to perform an instruction.  
 
-Result: Interface containing the declaration of the method to print to the output.
+**Result:** Interface containing the declaration of the method to print to the output.
 
 ## Important Data Structures:
 **Tree:** Used to validate instructions and returning its command.  
